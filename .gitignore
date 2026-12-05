@@ -70,3 +70,4 @@ tmp/
 
 # Large uncompressed datasets (compressed .gz format tracked instead)
 datasets/train_split.pt
+results/controlled_experiments/*.pt
